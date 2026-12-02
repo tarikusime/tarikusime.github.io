@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Free practical telecom engineering tutorials, technical articles and training in English, Amharic and Afaan Oromo.">
+  <title>Telecom Engineering Hub | Free Telecom Learning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="brand-mark">TE</span><span>Telecom Engineering <b>Hub</b><small>Learn • Practice • Connect</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  <nav id="mainNav">
+    <a href="#home" data-i18n="navHome">Home</a>
+    <a href="#topics" data-i18n="navTopics">Topics</a>
+    <a href="#learning" data-i18n="navLearning">Learning</a>
+    <a href="#about" data-i18n="navAbout">About</a>
+    <a href="#contact" data-i18n="navContact">Contact</a>
+    <select id="languageSelect" aria-label="Choose language">
+      <option value="en">English</option><option value="am">አማርኛ</option><option value="om">Afaan Oromoo</option>
+    </select>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="eyebrow" data-i18n="heroEyebrow">FREE TELECOM ENGINEERING EDUCATION</span>
+    <h1 data-i18n="heroTitle">Build your telecom knowledge. <em>One practical lesson at a time.</em></h1>
+    <p data-i18n="heroText">Explore practical tutorials, technical explanations and learning resources covering mobile networks, microwave transmission, fiber optics and telecom power systems.</p>
+    <div class="hero-actions">
+      <a class="button primary" href="#topics" data-i18n="exploreTopics">Explore topics</a>
+      <a class="button secondary" href="#learning" data-i18n="startLearning">Start learning</a>
+    </div>
+    <div class="free-note"><span>✓</span> <span data-i18n="freeNote">Free access. No account or registration required.</span></div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="signal signal-one"></div><div class="signal signal-two"></div><div class="signal signal-three"></div>
+    <div class="tower"><div class="tower-top"></div><div class="tower-body"></div><div class="tower-base"></div></div>
+    <div class="art-label">RAN • MW • FIBER • POWER</div>
+  </div>
+</section>
+
+<section class="section intro">
+  <div><span class="eyebrow" data-i18n="introEyebrow">LEARN BY DOING</span><h2 data-i18n="introTitle">Practical knowledge for telecom professionals and learners</h2></div>
+  <p data-i18n="introText">Straightforward explanations, field-oriented examples and step-by-step learning materials designed for students, technicians and network engineers.</p>
+</section>
+
+<section class="section" id="topics">
+  <div class="section-heading"><div><span class="eyebrow" data-i18n="topicsEyebrow">EXPLORE THE FIELD</span><h2 data-i18n="topicsTitle">Technical topics</h2></div><p data-i18n="topicsText">Choose a subject to begin exploring.</p></div>
+  <div class="topic-grid">
+    <article class="topic-card"><div class="topic-icon">📶</div><h3>RAN & Mobile Networks</h3><p data-i18n="ranDesc">2G, 3G, 4G LTE and 5G fundamentals, KPIs, traffic and troubleshooting.</p><a href="#learning" data-topic="ran" data-i18n="viewLessons">View lessons →</a></article>
+    <article class="topic-card"><div class="topic-icon">📡</div><h3>Microwave Transmission</h3><p data-i18n="mwDesc">Radio links, XPIC, ACM, alignment, RSL, capacity and link troubleshooting.</p><a href="#learning" data-topic="microwave" data-i18n="viewLessons">View lessons →</a></article>
+    <article class="topic-card"><div class="topic-icon">🔌</div><h3>Fiber Optics & GPON</h3><p data-i18n="fiberDesc">Fiber basics, ODF, splicing, optical power, OLT and GPON concepts.</p><a href="#learning" data-topic="fiber" data-i18n="viewLessons">View lessons →</a></article>
+    <article class="topic-card"><div class="topic-icon">🔋</div><h3>Telecom Power Systems</h3><p data-i18n="powerDesc">Rectifiers, batteries, generators, solar systems and backup calculations.</p><a href="#learning" data-topic="power" data-i18n="viewLessons">View lessons →</a></article>
+    <article class="topic-card"><div class="topic-icon">🛠️</div><h3>Operations & Maintenance</h3><p data-i18n="omDesc">Preventive maintenance, alarm handling, site inspections and fault analysis.</p><a href="#learning" data-topic="om" data-i18n="viewLessons">View lessons →</a></article>
+    <article class="topic-card"><div class="topic-icon">🎓</div><h3>Technical Training</h3><p data-i18n="trainingDesc">Structured learning paths, practical exercises and engineering fundamentals.</p><a href="#learning" data-i18n="viewLessons">View lessons →</a></article>
+  </div>
+</section>
+
+<section class="learning-section" id="learning">
+  <div class="section">
+    <div class="section-heading"><div><span class="eyebrow" data-i18n="learningEyebrow">LEARNING LIBRARY</span><h2 data-i18n="learningTitle">Start with these lessons</h2></div><p data-i18n="learningText">The library will grow with new tutorials and downloadable resources.</p></div>
+    <div class="search-row"><input id="lessonSearch" type="search" placeholder="Search lessons..." data-i18n-placeholder="searchPlaceholder"><span id="lessonCount">6 lessons</span></div>
+    <div class="lesson-grid" id="lessonGrid">
+      <article class="lesson-card" data-category="ran"><span class="tag">RAN</span><h3>Understanding 2G CS Traffic (Erlang)</h3><p>Learn what circuit-switched traffic means and how Erlang is used to measure voice traffic.</p><span class="lesson-level">Beginner · 8 min read</span></article>
+      <article class="lesson-card" data-category="ran"><span class="tag">4G LTE</span><h3>Measuring LTE Packet-Switched Traffic</h3><p>Understand throughput, data volume, Mbps and the difference between traffic and user data.</p><span class="lesson-level">Beginner · 10 min read</span></article>
+      <article class="lesson-card" data-category="microwave"><span class="tag">MICROWAVE</span><h3>Microwave XPIC: Basic Principles</h3><p>Understand cross-polarization interference cancellation and the purpose of XPIC links.</p><span class="lesson-level">Intermediate · 12 min read</span></article>
+      <article class="lesson-card" data-category="microwave"><span class="tag">MICROWAVE</span><h3>Microwave Link RSL and Alignment</h3><p>Learn the meaning of received signal level and the key checks during link alignment.</p><span class="lesson-level">Beginner · 9 min read</span></article>
+      <article class="lesson-card" data-category="fiber"><span class="tag">FIBER</span><h3>Introduction to GPON and OLT</h3><p>Explore the basic GPON architecture, OLT, ONT and passive optical distribution network.</p><span class="lesson-level">Beginner · 10 min read</span></article>
+      <article class="lesson-card" data-category="power"><span class="tag">POWER</span><h3>Calculating Telecom Battery Backup Time</h3><p>Use battery voltage, capacity and load current to estimate backup duration.</p><span class="lesson-level">Beginner · 7 min read</span></article>
+    </div>
+    <p class="library-note" data-i18n="libraryNote">These are starter lesson topics. Full articles and downloadable PDF materials can be added next.</p>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <div class="about-panel"><span class="eyebrow" data-i18n="aboutEyebrow">ABOUT THE HUB</span><h2 data-i18n="aboutTitle">Knowledge should be accessible to everyone.</h2><p data-i18n="aboutText">Telecom Engineering Hub is an independent learning space sharing practical telecom engineering knowledge. The goal is to make technical concepts easier to understand and apply through clear explanations and real-world learning examples.</p><div class="language-pills"><span>English</span><span>አማርኛ</span><span>Afaan Oromoo</span></div></div>
+  <div class="about-points"><div><b>01</b><span><strong data-i18n="pointOneTitle">Always free</strong><small data-i18n="pointOneText">No subscription, login or registration.</small></span></div><div><b>02</b><span><strong data-i18n="pointTwoTitle">Practical learning</strong><small data-i18n="pointTwoText">Field-oriented examples and step-by-step guides.</small></span></div><div><b>03</b><span><strong data-i18n="pointThreeTitle">Three languages</strong><small data-i18n="pointThreeText">English, Amharic and Afaan Oromo.</small></span></div></div>
+</section>
+
+<section class="contact-section" id="contact"><div class="section contact-inner"><div><span class="eyebrow" data-i18n="contactEyebrow">GET IN TOUCH</span><h2 data-i18n="contactTitle">Have a technical question or topic suggestion?</h2><p data-i18n="contactText">Send a message or suggest a tutorial you would like to see on the Hub.</p></div><a class="button primary" href="mailto:YOUR_simebedasa@gmail.com" data-i18n="contactButton">Contact the Hub</a></div></section>
+</main>
+<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">TE</span><span>Telecom Engineering <b>Hub</b><small>Learn • Practice • Connect</small></span></a><p>© <span id="year"></span> Telecom Engineering Hub. <span data-i18n="footerText">Free learning for everyone.</span></p></footer>
+<script src="script.js"></script>
+</body></html>
