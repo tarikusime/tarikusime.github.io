@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Understanding 2G CS Traffic | Telecom Engineering Hub</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.8;
+      margin: 0;
+      background: #f4f7fb;
+      color: #263445;
+    }
+    header {
+      background: #102b46;
+      color: white;
+      padding: 25px 8%;
+    }
+    header a {
+      color: white;
+      text-decoration: none;
+    }
+    main {
+      max-width: 900px;
+      margin: 35px auto;
+      padding: 35px;
+      background: white;
+      border-radius: 12px;
+    }
+    h1, h2 { color: #123d63; }
+    .category {
+      color: #1681a5;
+      font-weight: bold;
+    }
+    .formula {
+      background: #eaf3fa;
+      padding: 18px;
+      border-left: 4px solid #1681a5;
+      font-weight: bold;
+      margin: 20px 0;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <a href="index.html">← Telecom Engineering Hub</a>
+</header>
+
+<main>
+  <p class="category">RAN | BEGINNER | 8–10 MIN READ</p>
+
+  <h1>Understanding 2G CS Traffic (Erlang)</h1>
+
+  <h2>1. Introduction</h2>
+  <p>
+    In 2G GSM networks, voice communication is traditionally
+    provided through Circuit-Switched (CS) technology.
+    CS traffic represents the network capacity occupied by
+    voice calls during a specific measurement period.
+  </p>
+
+  <p>
+    Telecom engineers use Erlang (Erl) as the standard unit
+    for measuring voice traffic intensity.
+  </p>
+
+  <h2>2. What Is Erlang?</h2>
+  <p>
+    One Erlang represents one communication channel being
+    continuously occupied for one hour during a one-hour
+    observation period.
+  </p>
+  <ul>
+    <li>1 Erlang = one continuously occupied channel.</li>
+    <li>5 Erlangs = an average of five occupied channels.</li>
+    <li>10 Erlangs = an average of ten occupied channels.</li>
+  </ul>
+
+  <h2>3. CS Traffic Calculation Formula</h2>
+  <div class="formula">
+    Traffic (Erlang) = Total Call Holding Time / Observation Period
+  </div>
+  <p>
+    Alternatively:
+  </p>
+  <div class="formula">
+    A = (Number of Calls × Average Call Duration) / Observation Period
+  </div>
+
+  <h2>4. Practical Calculation Example</h2>
+  <p>Assume a GSM cell handles:</p>
+  <ul>
+    <li>Total calls: 120</li>
+    <li>Average call duration: 180 seconds</li>
+    <li>Observation period: 3,600 seconds</li>
+  </ul>
+  <p>Calculation:</p>
+  <div class="formula">
+    A = (120 × 180) / 3600<br>
+    A = 21,600 / 3,600<br>
+    A = 6 Erlangs
+  </div>
+  <p>
+    Therefore, the cell carries an average voice traffic
+    intensity of 6 Erlangs during the observation period.
+  </p>
+
+  <h2>5. Channel Occupancy Example</h2>
+  <p>
+    Assume a cell carries 15 Erlangs and has 20 available
+    traffic channels.
+  </p>
+  <div class="formula">
+    Occupancy = (15 / 20) × 100 = 75%
+  </div>
+  <p>
+    This is average channel occupancy, not the probability
+    of call blocking.
+  </p>
+
+  <h2>6. Monitoring CS Traffic in ZTE NetNumen UME</h2>
+  <ol>
+    <li>Select the required GSM network element.</li>
+    <li>Open the BSC or cell-level performance measurements.</li>
+    <li>Choose the required measurement period.</li>
+    <li>Identify the relevant traffic performance counters.</li>
+    <li>Review traffic values in Erlangs.</li>
+    <li>Compare traffic across cells and busy-hour periods.</li>
+    <li>Identify cells experiencing high traffic utilization.</li>
+  </ol>
+  <p>
+    Exact menu names and counter definitions depend on the
+    NetNumen UME version and network configuration.
+  </p>
+
+  <h2>7. Why CS Traffic Monitoring Is Important</h2>
+  <ul>
+    <li>Identify high-traffic cells.</li>
+    <li>Detect potential congestion.</li>
+    <li>Evaluate traffic distribution.</li>
+    <li>Support capacity expansion decisions.</li>
+    <li>Improve voice service availability.</li>
+    <li>Monitor network performance trends.</li>
+  </ul>
+
+  <h2>8. Conclusion</h2>
+  <p>
+    Erlang is a fundamental measurement unit in GSM voice
+    traffic analysis. Understanding how to calculate and
+    interpret CS traffic helps telecom engineers monitor
+    network utilization, identify congestion and support
+    effective radio network planning.
+  </p>
+
+  <div class="formula">
+    Key formula: Traffic (Erlang) =
+    Total Call Holding Time / Observation Period
+  </div>
+
+  <p><a href="index.html">← Back to Learning Library</a></p>
+</main>
+
+<footer>
+  © Telecom Engineering Hub | Learn • Practice • Connect
+</footer>
+
+</body>
+</html>
