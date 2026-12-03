@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculating Telecom Battery Backup Time | Telecom Engineering Hub</title>
+<style>
+body{font-family:Arial,sans-serif;line-height:1.7;margin:0;background:#f4f7fb;color:#263445}
+header{background:#073b66;color:white;padding:35px 20px;text-align:center}
+main{max-width:900px;margin:30px auto;padding:25px;background:white;border-radius:10px}
+h2{color:#07558c;margin-top:30px}
+h3{color:#1673a5}
+pre{background:#eef3f8;padding:15px;overflow-x:auto;border-radius:6px}
+.note{background:#e8f4ff;border-left:4px solid #1683c7;padding:14px;margin:20px 0}
+footer{text-align:center;padding:20px;color:#667}
+a{color:#0877b9}
+table{width:100%;border-collapse:collapse;margin:15px 0}
+th,td{border:1px solid #ddd;padding:10px;text-align:left}
+th{background:#e8f1f8}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Calculating Telecom Battery Backup Time</h1>
+<p>Understanding Battery Capacity, Power Consumption and Backup Duration</p>
+</header>
+
+<main>
+
+<p><a href="index.html">← Back to Learning Library</a></p>
+
+<h2>1. Introduction</h2>
+
+<p>
+Telecommunication sites require a reliable DC power supply to maintain
+network availability. Batteries provide backup power when the commercial
+electricity supply fails.
+</p>
+
+<p>
+Telecom engineers must understand battery capacity, equipment load,
+discharge limits and backup time to maintain reliable network operation.
+</p>
+
+<h2>2. Understanding Battery Voltage and Capacity</h2>
+
+<p><strong>Voltage (V):</strong> The electrical potential supplied by a battery.</p>
+
+<p><strong>Capacity (Ah):</strong> Ampere-hour capacity indicates how much
+electrical charge a battery can deliver under specified test conditions.</p>
+
+<p>Common telecom battery configurations include:</p>
+
+<table>
+<tr><th>Configuration</th><th>Nominal Voltage</th></tr>
+<tr><td>4 × 12V batteries in series</td><td>48V</td></tr>
+<tr><td>8 × 12V batteries in series-parallel</td><td>48V, increased capacity</td></tr>
+<tr><td>48V lithium battery system</td><td>48V nominal system</td></tr>
+</table>
+
+<div class="note">
+<strong>Important:</strong> Batteries connected in series increase voltage,
+while parallel connections increase available ampere-hour capacity.
+Always follow the manufacturer's connection and protection requirements.
+</div>
+
+<h2>3. Calculating Battery Energy</h2>
+
+<p>For a simplified nominal energy estimate:</p>
+
+<pre>
+Energy (Wh) = Battery Voltage (V) × Capacity (Ah)
+</pre>
+
+<p><strong>Example:</strong></p>
+
+<p>A 48V, 200Ah battery bank:</p>
+
+<pre>
+Energy = 48 × 200
+Energy = 9,600 Wh
+Energy = 9.6 kWh
+</pre>
+
+<p>This is the nominal stored energy, not necessarily the usable energy.</p>
+
+<h2>4. Understanding Telecom Site Load</h2>
+
+<p>
+A telecom site's total DC load is the combined power consumption
+of its connected equipment.
+</p>
+
+<p>Typical loads include:</p>
+
+<ul>
+<li>2G, 3G and 4G radio equipment.</li>
+<li>Baseband units and transmission equipment.</li>
+<li>Microwave radio equipment.</li>
+<li>Routers and transmission switches.</li>
+<li>Cooling and other DC-powered equipment, where applicable.</li>
+</ul>
+
+<h2>5. Calculating Battery Backup Time</h2>
+
+<p>A simplified backup-time formula is:</p>
+
+<pre>
+Backup Time (hours) =
+Usable Battery Energy (Wh) ÷ Load Power (W)
+</pre>
+
+<p><strong>Practical example:</strong></p>
+
+<p>Assume:</p>
+
+<ul>
+<li>Battery system: 48V, 200Ah</li>
+<li>Nominal battery energy: 9,600Wh</li>
+<li>Site DC load: 1,200W</li>
+<li>Usable energy assumption: 80% of nominal energy</li>
+</ul>
+
+<pre>
+Usable Energy = 9,600 × 0.80
+Usable Energy = 7,680Wh
+
+Backup Time = 7,680 ÷ 1,200
+
+Backup Time = 6.4 hours
+</pre>
+
+<p>
+Under these simplified assumptions, the battery system can support
+the 1,200W load for approximately 6.4 hours.
+</p>
+
+<div class="note">
+<strong>Engineering note:</strong> Actual backup time depends on battery
+chemistry, temperature, battery age, discharge rate, operating voltage,
+conversion losses and the manufacturer's recommended depth of discharge.
+</div>
+
+<h2>6. Calculating DC Current</h2>
+
+<p>For a DC system, current can be estimated using:</p>
+
+<pre>
+Current (A) = Power (W) ÷ Voltage (V)
+</pre>
+
+<p><strong>Example:</strong> A telecom site consumes 1,200W at 48V.</p>
+
+<pre>
+Current = 1,200 ÷ 48
+Current = 25A
+</pre>
+
+<p>The estimated load current is 25A at nominal 48V.</p>
+
+<h2>7. Factors Affecting Battery Backup Time</h2>
+
+<ul>
+<li><strong>Battery age:</strong> Older batteries generally have reduced capacity.</li>
+<li><strong>Temperature:</strong> Temperature outside the recommended operating range affects performance and lifetime.</li>
+<li><strong>Load consumption:</strong> Higher equipment load reduces backup duration.</li>
+<li><strong>Depth of discharge:</strong> The permitted discharge level affects usable energy and battery life.</li>
+<li><strong>Battery condition:</strong> Weak or unbalanced batteries can reduce system performance.</li>
+<li><strong>Connections:</strong> Loose or corroded connections can cause voltage drops and heating.</li>
+</ul>
+
+<h2>8. Battery Maintenance and Troubleshooting</h2>
+
+<p>Recommended field checks include:</p>
+
+<ol>
+<li>Inspect battery terminals and connections.</li>
+<li>Check battery voltage and system voltage.</li>
+<li>Inspect battery temperature and physical condition.</li>
+<li>Check rectifier and DC power-system alarms.</li>
+<li>Review battery charging status and current.</li>
+<li>Check backup performance during approved battery tests.</li>
+<li>Record battery condition and maintenance results.</li>
+</ol>
+
+<h2>9. Practical Engineering Exercise</h2>
+
+<p>Consider a telecom site with the following configuration:</p>
+
+<ul>
+<li>Battery system: 48V, 300Ah</li>
+<li>Site load: 1,500W</li>
+<li>Assumed usable battery energy: 80%</li>
+</ul>
+
+<p>Calculate:</p>
+
+<ol>
+<li>Nominal battery energy in Wh.</li>
+<li>Usable battery energy in Wh.</li>
+<li>Estimated backup time in hours.</li>
+<li>Estimated DC load current at 48V.</li>
+</ol>
+
+<p><strong>Answers:</strong></p>
+
+<pre>
+Nominal Energy = 48 × 300
+               = 14,400Wh
+
+Usable Energy = 14,400 × 0.80
+              = 11,520Wh
+
+Backup Time = 11,520 ÷ 1,500
+            = 7.68 hours
+
+Load Current = 1,500 ÷ 48
+             = 31.25A
+</pre>
+
+<h2>10. Summary</h2>
+
+<p>
+Battery backup calculations are important for telecom site reliability.
+Engineers should consider battery voltage, capacity, equipment load,
+usable energy and battery condition when estimating backup duration.
+</p>
+
+<div class="note">
+<strong>Safety reminder:</strong> Telecom battery systems can deliver
+very high short-circuit currents. Use appropriate PPE, insulated tools
+and approved site procedures. Never short-circuit battery terminals.
+</div>
+
+<p><a href="index.html">← Return to Telecom Engineering Hub</a></p>
+
+</main>
+
+<footer>
+<p>Telecom Engineering Hub | Practical Telecom Knowledge</p>
+</footer>
+
+</body>
+</html>
