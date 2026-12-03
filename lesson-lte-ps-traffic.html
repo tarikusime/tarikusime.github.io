@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Measuring LTE Packet-Switched Traffic | Telecom Engineering Hub</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      background: #f4f7fb;
+      color: #263238;
+    }
+
+    header {
+      background: #073b66;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 8px;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #07558a;
+      margin-top: 30px;
+    }
+
+    .formula {
+      background: #eaf3fb;
+      padding: 15px;
+      border-left: 4px solid #07558a;
+      margin: 20px 0;
+      font-weight: bold;
+    }
+
+    .example {
+      background: #f0f8f0;
+      padding: 15px;
+      border-left: 4px solid #27833c;
+      margin: 20px 0;
+    }
+
+    .note {
+      background: #fff7e6;
+      padding: 15px;
+      border-left: 4px solid #e0a000;
+      margin: 20px 0;
+    }
+
+    ul, ol {
+      padding-left: 25px;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 10px 18px;
+      background: #07558a;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Measuring LTE Packet-Switched Traffic</h1>
+  <p>Practical Guide to LTE Data Traffic Monitoring</p>
+</header>
+
+<main>
+
+  <p>
+    LTE (Long-Term Evolution) is a 4G mobile communication technology
+    designed to provide high-speed packet-switched data services.
+    Unlike traditional 2G circuit-switched voice traffic, LTE mainly
+    carries user data through packet-based communication.
+  </p>
+
+  <h2>1. What Is LTE PS Traffic?</h2>
+
+  <p>
+    LTE Packet-Switched (PS) traffic refers to the volume of data
+    transmitted and received by mobile users through an LTE network.
+    Examples include web browsing, video streaming, social media,
+    file downloads, and other internet services.
+  </p>
+
+  <p>
+    LTE traffic can be measured using two important indicators:
+  </p>
+
+  <ul>
+    <li><strong>Data Volume:</strong> The total amount of data transferred, measured in KB, MB, or GB.</li>
+    <li><strong>Throughput:</strong> The rate at which data is transferred, measured in kbps or Mbps.</li>
+  </ul>
+
+  <h2>2. Difference Between Data Volume and Throughput</h2>
+
+  <p>
+    Data volume and throughput are related, but they are not the same.
+  </p>
+
+  <ul>
+    <li>GB or MB tells us how much data was transferred.</li>
+    <li>Mbps or kbps tells us how quickly data was transferred.</li>
+  </ul>
+
+  <div class="note">
+    <strong>Important:</strong> Do not confuse MB (Megabytes) with Mb
+    (Megabits). One byte contains eight bits.
+  </div>
+
+  <h2>3. How to Calculate Average Throughput</h2>
+
+  <p>
+    Average throughput can be calculated by dividing the total data
+    transferred by the observation time.
+  </p>
+
+  <div class="formula">
+    Average Throughput = Total Data Volume (bits) / Time (seconds)
+  </div>
+
+  <div class="example">
+    <strong>Practical Example:</strong>
+    <p>
+      Assume a mobile user downloads 1 GB of data over a period of
+      2 hours.
+    </p>
+
+    <p>
+      1 GB = 8 gigabits (assuming decimal units).
+    </p>
+
+    <p>
+      2 hours = 7,200 seconds.
+    </p>
+
+    <p>
+      Average Throughput = 8,000,000,000 / 7,200
+    </p>
+
+    <p>
+      <strong>Average Throughput ≈ 1.11 Mbps</strong>
+    </p>
+  </div>
+
+  <p>
+    This is the average data rate over the entire two-hour period.
+    Actual download speed may be higher or lower at different times.
+  </p>
+
+  <h2>4. LTE Traffic Monitoring in a Mobile Network</h2>
+
+  <p>
+    Network engineers monitor LTE traffic to understand network
+    utilization, user experience, capacity requirements, and
+    traffic growth.
+  </p>
+
+  <p>Common monitoring levels include:</p>
+
+  <ul>
+    <li><strong>Cell Level:</strong> Traffic carried by an individual LTE cell.</li>
+    <li><strong>Site Level:</strong> Combined traffic from cells at a particular site.</li>
+    <li><strong>eNodeB Level:</strong> Traffic handled by an LTE base station.</li>
+    <li><strong>Network Level:</strong> Overall traffic across multiple sites or regions.</li>
+  </ul>
+
+  <h2>5. Monitoring LTE PS Traffic Using ZTE NetNumen UME</h2>
+
+  <p>
+    ZTE NetNumen UME provides network management and performance
+    monitoring functions. Engineers can use its performance
+    management features to investigate LTE traffic.
+  </p>
+
+  <p>A general monitoring procedure is:</p>
+
+  <ol>
+    <li>Log in to the NetNumen UME system.</li>
+    <li>Open the performance management or performance monitoring function.</li>
+    <li>Select the LTE network elements or eNodeBs to investigate.</li>
+    <li>Choose the required cells or measurement objects.</li>
+    <li>Select the relevant traffic and data-volume performance indicators.</li>
+    <li>Set the measurement period, such as 15 minutes, one hour, or 24 hours.</li>
+    <li>Generate the report and analyze the results.</li>
+  </ol>
+
+  <div class="note">
+    <strong>Note:</strong> Exact menu names, counter names, and report
+    options depend on the NetNumen UME software version and network
+    configuration. Use the approved counter definitions for your network.
+  </div>
+
+  <h2>6. Why LTE Traffic Monitoring Is Important</h2>
+
+  <ul>
+    <li>Identifies high-traffic and congested cells.</li>
+    <li>Supports capacity planning and network expansion.</li>
+    <li>Helps engineers analyze user data consumption.</li>
+    <li>Supports traffic balancing and network optimization.</li>
+    <li>Helps identify abnormal traffic changes.</li>
+    <li>Improves network performance and user experience.</li>
+  </ul>
+
+  <h2>7. Practical Network Engineering Example</h2>
+
+  <p>
+    Assume an LTE site has three sectors. Their daily data volumes
+    are as follows:
+  </p>
+
+  <ul>
+    <li>Sector 1: 120 GB</li>
+    <li>Sector 2: 180 GB</li>
+    <li>Sector 3: 100 GB</li>
+  </ul>
+
+  <div class="example">
+    <strong>Total Daily Site Traffic:</strong>
+    <p>120 GB + 180 GB + 100 GB = 400 GB</p>
+    <p><strong>Total = 400 GB per day</strong></p>
+  </div>
+
+  <p>
+    Sector 2 carries the highest data volume. Engineers can investigate
+    its utilization, throughput, radio conditions, and available
+    capacity to determine whether optimization is required.
+  </p>
+
+  <h2>Conclusion</h2>
+
+  <p>
+    LTE PS traffic measurement is an important activity in mobile
+    network operations and maintenance. Understanding data volume,
+    throughput, and cell-level traffic helps network engineers
+    monitor performance, identify capacity challenges, and improve
+    service quality.
+  </p>
+
+  <a href="index.html#learning" class="back-link">
+    ← Back to Learning Library
+  </a>
+
+</main>
+
+<footer>
+  <p>© 2026 Telecom Engineering Hub | Practical Telecom Knowledge</p>
+</footer>
+
+</body>
+</html>
