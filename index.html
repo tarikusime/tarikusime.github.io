@@ -200,4 +200,49 @@
 </main>
 <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">TE</span><span>Telecom Engineering <b>Hub</b><small>Learn • Practice • Connect</small></span></a><p>© <span id="year"></span> Telecom Engineering Hub. <span data-i18n="footerText">Free learning for everyone.</span></p></footer>
 <script src="script.js"></script>
-</body></html>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const searchInput = document.getElementById("lessonSearch");
+  const lessonCards = document.querySelectorAll("#lessonGrid .lesson-card");
+  const count = document.getElementById("lessonCount");
+  const filterButtons = document.querySelectorAll(".filter-btn");
+
+  let activeFilter = "all";
+
+  function updateLessons() {
+    const term = searchInput ? searchInput.value.trim().toLowerCase() : "";
+    let visible = 0;
+
+    lessonCards.forEach(card => {
+      const category = card.dataset.category || "";
+      const text = card.textContent.toLowerCase();
+      const show =
+        (activeFilter === "all" || category === activeFilter) &&
+        text.includes(term);
+
+      card.hidden = !show;
+      if (show) visible++;
+    });
+
+    if (count) {
+      count.textContent = visible + (visible === 1 ? " lesson" : " lessons");
+    }
+  }
+
+  if (searchInput) searchInput.addEventListener("input", updateLessons);
+
+  filterButtons.forEach(button => {
+    button.addEventListener("click", function () {
+      activeFilter = this.dataset.filter || "all";
+      filterButtons.forEach(btn =>
+        btn.classList.toggle("active", btn === this)
+      );
+      updateLessons();
+    });
+  });
+
+  updateLessons();
+});
+</script>
+</body>
+</html>
