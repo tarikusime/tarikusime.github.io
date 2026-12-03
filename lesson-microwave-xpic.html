@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Microwave XPIC: Basic Principles | Telecom Engineering Hub</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      background: #f4f7fb;
+      color: #263238;
+    }
+
+    header {
+      background: #073b66;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #07558a;
+      margin-top: 30px;
+    }
+
+    .formula {
+      background: #eaf3fb;
+      padding: 15px;
+      border-left: 4px solid #07558a;
+      margin: 20px 0;
+    }
+
+    .example {
+      background: #f0f8f0;
+      padding: 15px;
+      border-left: 4px solid #27833c;
+      margin: 20px 0;
+    }
+
+    .note {
+      background: #fff7e6;
+      padding: 15px;
+      border-left: 4px solid #e0a000;
+      margin: 20px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background: #eaf3fb;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 10px 18px;
+      background: #07558a;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Microwave XPIC: Basic Principles</h1>
+  <p>Understanding Cross-Polarization Interference Cancellation</p>
+</header>
+
+<main>
+
+  <p>
+    Microwave transmission is widely used in mobile telecommunications
+    networks to connect base stations and transport voice and data traffic.
+    As network traffic increases, engineers need methods to improve
+    microwave link capacity without always installing additional antennas
+    or using more frequency spectrum.
+  </p>
+
+  <p>
+    One important technology used for this purpose is XPIC.
+  </p>
+
+  <h2>1. What Is XPIC?</h2>
+
+  <p>
+    XPIC stands for <strong>Cross-Polarization Interference Cancellation</strong>.
+    It is a microwave transmission technology that allows two independent
+    data streams to be transmitted over the same radio frequency channel
+    using two orthogonal polarizations.
+  </p>
+
+  <p>
+    These two polarizations are normally:
+  </p>
+
+  <ul>
+    <li>Vertical polarization (V)</li>
+    <li>Horizontal polarization (H)</li>
+  </ul>
+
+  <p>
+    XPIC processing helps reduce interference between the two
+    polarization channels at the receiving end.
+  </p>
+
+  <h2>2. How Does XPIC Work?</h2>
+
+  <p>
+    In a conventional single-polarization microwave link, one radio
+    channel carries one data stream using either vertical or horizontal
+    polarization.
+  </p>
+
+  <p>
+    With XPIC, two radio channels use the same frequency channel:
+  </p>
+
+  <ul>
+    <li>One channel transmits using vertical polarization.</li>
+    <li>The other channel transmits using horizontal polarization.</li>
+  </ul>
+
+  <p>
+    At the receiving end, the radio equipment receives both signals.
+    XPIC processing estimates and cancels the unwanted cross-polarization
+    interference, helping recover the two separate data streams.
+  </p>
+
+  <div class="note">
+    <strong>Important:</strong> XPIC does not mean that interference
+    disappears completely. Its effectiveness depends on radio equipment,
+    antenna performance, polarization discrimination, alignment, and
+    propagation conditions.
+  </div>
+
+  <h2>3. XPIC Radio Link Configuration</h2>
+
+  <p>
+    A typical XPIC link requires two compatible radio transmission
+    paths at each end of the link.
+  </p>
+
+  <p>Basic arrangement:</p>
+
+  <table>
+    <tr>
+      <th>Radio Channel</th>
+      <th>Polarization</th>
+      <th>Function</th>
+    </tr>
+    <tr>
+      <td>Radio 1</td>
+      <td>Vertical (V)</td>
+      <td>Carries the first data stream</td>
+    </tr>
+    <tr>
+      <td>Radio 2</td>
+      <td>Horizontal (H)</td>
+      <td>Carries the second data stream</td>
+    </tr>
+  </table>
+
+  <p>
+    Both channels use the same frequency channel, with different
+    polarizations, and require compatible XPIC configuration at
+    both ends.
+  </p>
+
+  <h2>4. Benefits of XPIC</h2>
+
+  <ul>
+    <li>Increases microwave link capacity.</li>
+    <li>Improves spectrum utilization.</li>
+    <li>Allows two independent data streams on the same frequency channel.</li>
+    <li>Can reduce the need for additional frequency resources.</li>
+    <li>Supports higher-capacity mobile backhaul networks.</li>
+  </ul>
+
+  <h2>5. Practical Capacity Example</h2>
+
+  <p>
+    Assume a microwave link provides 200 Mbps using one polarization.
+  </p>
+
+  <div class="example">
+    <strong>Without XPIC:</strong>
+    <p>One polarization = 200 Mbps</p>
+
+    <strong>With XPIC:</strong>
+    <p>Vertical polarization = 200 Mbps</p>
+    <p>Horizontal polarization = 200 Mbps</p>
+    <p><strong>Total theoretical capacity = 400 Mbps</strong></p>
+  </div>
+
+  <p>
+    This example assumes both channels support the same capacity.
+    Actual throughput depends on radio configuration, modulation,
+    channel bandwidth, coding, and implementation.
+  </p>
+
+  <h2>6. XPIC in ZTE Microwave Equipment</h2>
+
+  <p>
+    ZTE microwave radio equipment, including NR9350 systems, can
+    support high-capacity transmission configurations.
+    The exact XPIC capability and configuration depend on the
+    equipment model, software release, and licensed features.
+  </p>
+
+  <p>
+    During installation and commissioning, engineers should verify:
+  </p>
+
+  <ol>
+    <li>Both radio channels are correctly configured.</li>
+    <li>Both ends use compatible frequency and channel bandwidth settings.</li>
+    <li>Vertical and horizontal polarization are correctly assigned.</li>
+    <li>XPIC functionality is enabled and operational.</li>
+    <li>Radio alignment and antenna polarization are correct.</li>
+    <li>RSL and link quality are within the expected limits.</li>
+    <li>Traffic passes correctly through both channels.</li>
+  </ol>
+
+  <h2>7. Common XPIC Problems and Troubleshooting</h2>
+
+  <table>
+    <tr>
+      <th>Problem</th>
+      <th>Possible Cause</th>
+      <th>Recommended Check</th>
+    </tr>
+    <tr>
+      <td>XPIC alarm</td>
+      <td>Configuration mismatch or XPIC processing issue</td>
+      <td>Check both radio configurations and alarms.</td>
+    </tr>
+    <tr>
+      <td>Low capacity</td>
+      <td>One channel not operating correctly</td>
+      <td>Check both channels and traffic statistics.</td>
+    </tr>
+    <tr>
+      <td>High interference</td>
+      <td>Poor polarization discrimination</td>
+      <td>Inspect antenna alignment and polarization.</td>
+    </tr>
+    <tr>
+      <td>Unstable RSL</td>
+      <td>Alignment, obstruction, or propagation problem</td>
+      <td>Check RSL trends and antenna path conditions.</td>
+    </tr>
+    <tr>
+      <td>Traffic interruption</td>
+      <td>Radio, interface, or configuration fault</td>
+      <td>Check radio status, interfaces, and alarms.</td>
+    </tr>
+  </table>
+
+  <h2>8. Important Engineering Considerations</h2>
+
+  <ul>
+    <li>Correct antenna alignment is essential.</li>
+    <li>Polarization must be correctly assigned at both ends.</li>
+    <li>Both radio channels must have compatible configurations.</li>
+    <li>Check XPIC status and cross-polarization interference indicators.</li>
+    <li>Monitor RSL, modulation, error performance, and traffic capacity.</li>
+  </ul>
+
+  <h2>Conclusion</h2>
+
+  <p>
+    XPIC is an important microwave transmission technology that
+    increases link capacity by using vertical and horizontal
+    polarization on the same frequency channel.
+    Understanding XPIC operation, configuration, and troubleshooting
+    helps telecom engineers maintain reliable and high-capacity
+    mobile backhaul networks.
+  </p>
+
+  <a href="index.html#learning" class="back-link">
+    ← Back to Learning Library
+  </a>
+
+</main>
+
+<footer>
+  <p>© 2026 Telecom Engineering Hub | Practical Telecom Knowledge</p>
+</footer>
+
+</body>
+</html>
