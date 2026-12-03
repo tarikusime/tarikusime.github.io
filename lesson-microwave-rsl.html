@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Microwave Link RSL and Alignment | Telecom Engineering Hub</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      background: #f4f7fb;
+      color: #263238;
+    }
+
+    header {
+      background: #073b66;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #07558a;
+      margin-top: 30px;
+    }
+
+    .formula {
+      background: #eaf3fb;
+      padding: 15px;
+      border-left: 4px solid #07558a;
+      margin: 20px 0;
+    }
+
+    .example {
+      background: #f0f8f0;
+      padding: 15px;
+      border-left: 4px solid #27833c;
+      margin: 20px 0;
+    }
+
+    .note {
+      background: #fff7e6;
+      padding: 15px;
+      border-left: 4px solid #e0a000;
+      margin: 20px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background: #eaf3fb;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 10px 18px;
+      background: #07558a;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Microwave Link RSL and Alignment</h1>
+  <p>Practical Guide to Microwave Radio Link Installation and Maintenance</p>
+</header>
+
+<main>
+
+  <p>
+    Microwave transmission is an important part of mobile network
+    backhaul. It connects telecom sites and transports voice and data
+    traffic between network locations.
+  </p>
+
+  <p>
+    To maintain a reliable microwave link, engineers must monitor
+    Received Signal Level (RSL), antenna alignment, and link quality.
+  </p>
+
+  <h2>1. What Is RSL?</h2>
+
+  <p>
+    RSL stands for Received Signal Level. It represents the power
+    level of the microwave signal received by the radio equipment
+    at the opposite end of a link.
+  </p>
+
+  <p>
+    RSL is normally measured in dBm (decibels relative to one milliwatt).
+    Because received microwave power is usually very small, its value
+    is commonly negative.
+  </p>
+
+  <div class="note">
+    <strong>Important:</strong> A value closer to zero represents
+    a stronger received signal. For example, -40 dBm is stronger
+    than -60 dBm.
+  </div>
+
+  <h2>2. Understanding RSL Values</h2>
+
+  <table>
+    <tr>
+      <th>RSL Value</th>
+      <th>General Interpretation</th>
+    </tr>
+    <tr>
+      <td>-40 dBm</td>
+      <td>Stronger received signal</td>
+    </tr>
+    <tr>
+      <td>-50 dBm</td>
+      <td>Relatively strong signal</td>
+    </tr>
+    <tr>
+      <td>-60 dBm</td>
+      <td>Lower received power than -50 dBm</td>
+    </tr>
+    <tr>
+      <td>-70 dBm</td>
+      <td>Weaker received signal</td>
+    </tr>
+    <tr>
+      <td>-80 dBm</td>
+      <td>Very weak signal in many link configurations</td>
+    </tr>
+  </table>
+
+  <p>
+    These are illustrative values, not universal acceptance limits.
+    The acceptable RSL depends on the radio model, frequency,
+    channel bandwidth, modulation, and receiver sensitivity.
+  </p>
+
+  <h2>3. Factors Affecting RSL</h2>
+
+  <ul>
+    <li>Distance between the transmitting and receiving sites.</li>
+    <li>Frequency band and channel bandwidth.</li>
+    <li>Transmit power and antenna gain.</li>
+    <li>Antenna alignment accuracy.</li>
+    <li>Rain, atmospheric conditions, and multipath fading.</li>
+    <li>Obstacles and Fresnel zone clearance.</li>
+    <li>Damaged connectors, cables, or radio equipment.</li>
+  </ul>
+
+  <h2>4. What Is Antenna Alignment?</h2>
+
+  <p>
+    Antenna alignment is the process of adjusting the direction
+    of microwave antennas at both ends of a link to achieve
+    the intended signal reception.
+  </p>
+
+  <p>Two important alignment angles are:</p>
+
+  <ul>
+    <li><strong>Azimuth:</strong> Horizontal direction of the antenna.</li>
+    <li><strong>Elevation:</strong> Vertical direction or tilt of the antenna.</li>
+  </ul>
+
+  <p>
+    Both antennas must point accurately toward each other according
+    to the approved link design.
+  </p>
+
+  <h2>5. Practical Microwave Alignment Procedure</h2>
+
+  <ol>
+    <li>Confirm the correct site coordinates and antenna direction.</li>
+    <li>Check antenna mounting, brackets, and mechanical condition.</li>
+    <li>Verify the line of sight and Fresnel zone clearance.</li>
+    <li>Check the antenna polarization and installation orientation.</li>
+    <li>Adjust azimuth gradually while monitoring received signal level.</li>
+    <li>Adjust elevation to optimize the received signal.</li>
+    <li>Repeat adjustments at both ends when required.</li>
+    <li>Tighten all mounting bolts according to manufacturer specifications.</li>
+    <li>Record final RSL and compare it with the link budget prediction.</li>
+  </ol>
+
+  <div class="note">
+    <strong>Safety:</strong> Tower work must be performed by trained
+    personnel using approved fall-protection equipment and site
+    safety procedures. Never perform antenna alignment in unsafe
+    weather or without authorization.
+  </div>
+
+  <h2>6. Understanding the Link Budget</h2>
+
+  <p>
+    A microwave link budget estimates the expected received signal
+    power based on transmit power, antenna gains, and transmission
+    losses.
+  </p>
+
+  <div class="formula">
+    Expected RSL (dBm) = Transmit Power (dBm)
+    + Transmit Antenna Gain (dBi)
+    + Receive Antenna Gain (dBi)
+    − Free Space Path Loss (dB)
+    − Other Losses (dB)
+  </div>
+
+  <p>
+    The calculated RSL is compared with the measured RSL to
+    investigate unexpected link performance.
+  </p>
+
+  <div class="example">
+    <strong>Practical Example:</strong>
+
+    <p>Transmit power = +20 dBm</p>
+    <p>Transmit antenna gain = 30 dBi</p>
+    <p>Receive antenna gain = 30 dBi</p>
+    <p>Free space path loss = 130 dB</p>
+    <p>Other losses = 2 dB</p>
+
+    <p>
+      Expected RSL = 20 + 30 + 30 − 130 − 2
+    </p>
+
+    <p><strong>Expected RSL = -52 dBm</strong></p>
+  </div>
+
+  <h2>7. Monitoring RSL in ZTE Microwave Equipment</h2>
+
+  <p>
+    ZTE microwave systems, including NR9350, NR9150, and NR9200
+    families, provide radio performance and status information
+    depending on the equipment configuration.
+  </p>
+
+  <p>During routine maintenance, engineers should:</p>
+
+  <ol>
+    <li>Access the authorized network management system or radio interface.</li>
+    <li>Identify the microwave link and corresponding radio channel.</li>
+    <li>Check the current RSL for both transmission directions.</li>
+    <li>Compare measured RSL with the designed link budget.</li>
+    <li>Review RSL trends and historical performance.</li>
+    <li>Check alarms, modulation, and error performance.</li>
+  </ol>
+
+  <div class="note">
+    <strong>Note:</strong> Menu names and monitoring procedures vary
+    with the ZTE equipment model and software version. Use the
+    relevant equipment documentation for exact settings.
+  </div>
+
+  <h2>8. Common RSL Problems and Troubleshooting</h2>
+
+  <table>
+    <tr>
+      <th>Problem</th>
+      <th>Possible Cause</th>
+      <th>Recommended Action</th>
+    </tr>
+    <tr>
+      <td>Sudden RSL drop</td>
+      <td>Antenna movement or obstruction</td>
+      <td>Inspect alignment and the transmission path.</td>
+    </tr>
+    <tr>
+      <td>Gradual RSL degradation</td>
+      <td>Weather, antenna deterioration, or water ingress</td>
+      <td>Review trends and inspect outdoor equipment.</td>
+    </tr>
+    <tr>
+      <td>Unstable RSL</td>
+      <td>Multipath fading or loose mounting</td>
+      <td>Check environmental conditions and antenna mounting.</td>
+    </tr>
+    <tr>
+      <td>Different RSL at opposite ends</td>
+      <td>Different equipment settings or path conditions</td>
+      <td>Compare link budgets and radio configurations.</td>
+    </tr>
+    <tr>
+      <td>Low modulation</td>
+      <td>Insufficient signal quality or interference</td>
+      <td>Investigate RSL, errors, interference, and ACM operation.</td>
+    </tr>
+  </table>
+
+  <h2>9. RSL and Link Quality Are Not the Same</h2>
+
+  <p>
+    A good RSL does not automatically guarantee a good microwave
+    link. Engineers must also consider:
+  </p>
+
+  <ul>
+    <li>Signal-to-noise ratio (SNR).</li>
+    <li>Modulation and Adaptive Coding and Modulation (ACM).</li>
+    <li>Bit Error Rate (BER).</li>
+    <li>Radio alarms and error performance.</li>
+    <li>Available traffic capacity.</li>
+  </ul>
+
+  <h2>Conclusion</h2>
+
+  <p>
+    RSL monitoring and correct antenna alignment are essential
+    activities in microwave network operations and maintenance.
+    By understanding received signal levels, link budgets,
+    and common faults, telecom engineers can improve link
+    reliability and maintain stable network performance.
+  </p>
+
+  <a href="index.html#learning" class="back-link">
+    ← Back to Learning Library
+  </a>
+
+</main>
+
+<footer>
+  <p>© 2026 Telecom Engineering Hub | Practical Telecom Knowledge</p>
+</footer>
+
+</body>
+</html>
