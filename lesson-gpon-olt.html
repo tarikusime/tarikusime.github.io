@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Introduction to GPON and OLT | Telecom Engineering Hub</title>
+<style>
+body{font-family:Arial,sans-serif;line-height:1.7;margin:0;background:#f4f7fb;color:#263445}
+header{background:#073b66;color:white;padding:35px 20px;text-align:center}
+main{max-width:900px;margin:30px auto;padding:25px;background:white;border-radius:10px}
+h2{color:#07558c;margin-top:30px}
+h3{color:#1673a5}
+pre{background:#eef3f8;padding:15px;overflow-x:auto;border-radius:6px}
+.note{background:#e8f4ff;border-left:4px solid #1683c7;padding:14px;margin:20px 0}
+footer{text-align:center;padding:20px;color:#667}
+a{color:#0877b9}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Introduction to GPON and OLT</h1>
+<p>Understanding Fiber Access Network Architecture and Operation</p>
+</header>
+
+<main>
+
+<p><a href="index.html">← Back to Learning Library</a></p>
+
+<h2>1. What is GPON?</h2>
+<p>
+GPON stands for <strong>Gigabit-capable Passive Optical Network</strong>.
+It is a fiber-optic access technology used by telecom operators to deliver
+high-speed broadband services to residential and business customers.
+</p>
+
+<p>
+GPON uses optical fiber and passive optical splitters to distribute
+one optical signal from the service provider's central office to multiple
+subscribers.
+</p>
+
+<h2>2. Main GPON Network Components</h2>
+
+<h3>OLT – Optical Line Terminal</h3>
+<p>
+The OLT is installed at the service provider's central office.
+It controls and manages the GPON network and communicates with ONUs
+or ONTs at customer locations.
+</p>
+
+<h3>ODN – Optical Distribution Network</h3>
+<p>
+The ODN is the passive optical distribution infrastructure between
+the OLT and customer premises. It includes feeder fiber, distribution
+fiber, optical splitters, connectors and drop cables.
+</p>
+
+<h3>ONU – Optical Network Unit</h3>
+<p>
+An ONU converts optical signals into electrical signals and provides
+subscriber access interfaces. It is commonly installed at a customer
+location or access point.
+</p>
+
+<h3>ONT – Optical Network Terminal</h3>
+<p>
+An ONT is a type of ONU generally installed at the subscriber's premises.
+It provides services such as Ethernet, voice and sometimes Wi-Fi.
+</p>
+
+<h2>3. Basic GPON Architecture</h2>
+
+<pre>
+             Service Provider
+                    |
+                   OLT
+                    |
+              Feeder Fiber
+                    |
+             Optical Splitter
+               /    |    \
+              /     |     \
+           ONU     ONU    ONT
+            |       |      |
+          User    User   Customer
+         Network Network Network
+</pre>
+
+<p>
+The optical splitter divides the optical signal among multiple
+subscribers. Because it is passive, it does not require electrical
+power to operate.
+</p>
+
+<h2>4. How GPON Works</h2>
+
+<p><strong>Downstream:</strong> The OLT broadcasts downstream optical
+data toward connected ONUs and ONTs. Each subscriber device receives
+the data intended for it.</p>
+
+<p><strong>Upstream:</strong> ONUs and ONTs transmit data back toward
+the OLT using assigned time slots. This process is coordinated to
+avoid transmission collisions.</p>
+
+<h2>5. GPON Wavelengths and Data Rates</h2>
+
+<p>Common GPON wavelength bands are:</p>
+<ul>
+<li>Downstream: 1490 nm</li>
+<li>Upstream: 1310 nm</li>
+<li>Optional video overlay: 1550 nm</li>
+</ul>
+
+<p>Standard GPON line rates are approximately:</p>
+<ul>
+<li>Downstream: 2.488 Gbps</li>
+<li>Upstream: 1.244 Gbps</li>
+</ul>
+
+<p>These are shared PON line rates, not guaranteed individual
+subscriber speeds.</p>
+
+<h2>6. Optical Splitter and Split Ratio</h2>
+
+<p>
+An optical splitter divides optical power between multiple output
+ports. Common split ratios include:
+</p>
+
+<ul>
+<li>1:2</li>
+<li>1:4</li>
+<li>1:8</li>
+<li>1:16</li>
+<li>1:32</li>
+<li>1:64</li>
+</ul>
+
+<p>
+A higher split ratio allows more subscribers to share one PON port,
+but it also introduces greater optical splitting loss.
+</p>
+
+<div class="note">
+<strong>Important:</strong> Splitter loss, fiber attenuation,
+connector loss and splice loss must all be considered when calculating
+the optical link budget.
+</div>
+
+<h2>7. Optical Power and Link Budget</h2>
+
+<p>
+Optical power is commonly measured in dBm. During GPON troubleshooting,
+technicians check the received optical power at the OLT and ONU/ONT.
+</p>
+
+<p><strong>Basic link budget formula:</strong></p>
+
+<pre>
+Received Optical Power =
+Transmitted Optical Power - Total Optical Loss
+</pre>
+
+<p><strong>Example:</strong></p>
+
+<ul>
+<li>OLT transmitted power: +3 dBm</li>
+<li>Total optical path loss: 25 dB</li>
+<li>Expected received power: -22 dBm</li>
+</ul>
+
+<p>
+This is an illustrative calculation. Always compare measured power
+with the optical specifications of the actual OLT and ONU/ONT.
+</p>
+
+<h2>8. Basic GPON Troubleshooting</h2>
+
+<p>Common GPON problems include:</p>
+
+<ul>
+<li>ONU/ONT offline or not registered.</li>
+<li>Low received optical power.</li>
+<li>Fiber cut or damaged drop cable.</li>
+<li>Dirty or damaged optical connectors.</li>
+<li>Faulty optical splitter or excessive splitting loss.</li>
+<li>Incorrect ONU/ONT configuration.</li>
+</ul>
+
+<h3>Recommended Field Checks</h3>
+
+<ol>
+<li>Check OLT PON port status and alarms.</li>
+<li>Check ONU/ONT registration status.</li>
+<li>Measure optical power using an appropriate optical power meter.</li>
+<li>Inspect and clean fiber connectors using approved tools.</li>
+<li>Check fiber continuity and attenuation.</li>
+<li>Verify splitter connections and port assignments.</li>
+<li>Escalate suspected OLT or ONU hardware faults.</li>
+</ol>
+
+<h2>9. Why GPON Monitoring Is Important</h2>
+
+<p>
+Regular monitoring helps telecom engineers identify fiber degradation,
+offline subscribers, optical power problems and service interruptions.
+It also supports network capacity planning and service quality improvement.
+</p>
+
+<h2>10. Summary</h2>
+
+<p>
+GPON is an important fiber access technology. Understanding OLT,
+ODN, ONU, ONT, optical splitters, wavelength bands and optical power
+is essential for fiber network installation, operation and maintenance.
+</p>
+
+<div class="note">
+<strong>Practical reminder:</strong> Always follow the equipment
+manufacturer's optical power limits and safety procedures when
+working with fiber-optic equipment.
+</div>
+
+<p><a href="index.html">← Return to Telecom Engineering Hub</a></p>
+
+</main>
+
+<footer>
+<p>Telecom Engineering Hub | Practical Telecom Knowledge</p>
+</footer>
+
+</body>
+</html>
