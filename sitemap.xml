@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://tarikusime.github.io/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://tarikusime.github.io/lesson-2g-cs-traffic.html</loc>
+  </url>
+
+  <url>
+    <loc>https://tarikusime.github.io/lesson-lte-ps-traffic.html</loc>
+  </url>
+
+</urlset>
